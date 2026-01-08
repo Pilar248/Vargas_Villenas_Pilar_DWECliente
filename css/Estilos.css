@@ -1,0 +1,89 @@
+
+/* Botones del Index.html*/
+.boton-inicio-posicion {
+    text-align: center;
+    padding:10%;
+}
+.boton-inicio {
+    background-color: rgb(173, 170, 170);
+    cursor: pointer;
+    padding: 20px 40px;
+    margin: 50px;
+    border:none;
+}
+
+/* Formulario de Citas.html*/
+.formulario{
+    border: 2px solid black;
+    text-align: left;
+    width: 500px;
+    padding: 10px;
+    margin: 50px auto;
+    display: block;
+}
+
+ textarea{
+	width:90%;
+	height:90px;
+  border:1px solid #080808;
+	border-radius:3px;
+	background-color:#f6f6f6;	
+  margin: 10px;
+}
+.input-tipo{
+  width: 150px;
+  margin-right: 10px;
+  margin-top: 10px;
+  margin-bottom: 2px;
+ 
+
+}
+
+/*Estructura del body*/
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  flex-basis: 100px; /* Altura fija para la cabecera */
+  background-color: #f0f0f0;
+  padding: 20px;
+
+}
+
+
+main {
+  flex-grow: 1; 
+  background-color: #ffffff;
+  align-content: center;
+  text-align: center;
+}
+
+footer {
+  flex-basis: 100px; /* Altura fija para el pie de página */
+  background-color: #f0f0f0;
+  padding: 10px;
+  text-align: center;
+}
+
+.logo{
+  width: 100px;
+  height: 100px;
+}
+
+/*tabla citas*/
+#tablaCitas {
+  border: 2px solid ;
+  width: 100%;
+}
+
+th, td{
+    border: 1px solid;
+    text-align: center;
+}
+
+.botonesFormu{
+  text-align: center;
+}

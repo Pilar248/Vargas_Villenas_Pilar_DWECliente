@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../css/Estilos.css">
+    <title>Clínica dental</title>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <img src="../imagenes/logo.png" class="logo">
+    </header>
+
+    <main>
+        <div class="contenido">
+            <form id="formRegistro" class="formulario">
+
+                <h3>Día y hora de la cita</h3>
+
+                <label for="fecha">Fecha Cita:</label>
+                <input id="fecha" class="input-tipo" type="date" name="FechaCita" required>
+
+                <label for="hora">Hora Cita:</label>
+                <input id="hora" class="input-tipo" type="time" name="horaCita" required>
+
+                <p id="mensaje"></p>
+
+                <h3>Datos personales</h3>
+
+                <label for="nombre">Nombre:*</label>
+                <input id="nombre" class="input-tipo" type="text" name="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="apellidos">Apellido:*</label>
+                <input id="apellidos" class="input-tipo" type="text" name="Apellido" placeholder="Escribe el apellido" required><br>
+
+                <label for="telefono">Teléfono:*</label>
+                <input id="telefono" class="input-tipo" type="tel" name="telefono" pattern="[0-9]{9}" placeholder="Teléfono contacto" required>
+
+                <label for="dni">DNI:</label>
+                <input id="dni" class="input-tipo" type="text" name="DNI" placeholder="DNI" pattern="[0-9]{8}[A-Za-z]{1}" title="Debe contener 8 números y una letra (ej: 12345678A)"><br>
+
+                <label for="fechaNacimiento">Fecha de nacimiento:</label>
+                <input id="fechaNacimiento" class="input-tipo" type="date" name="fechaNacimiento"><br><br>
+
+                <label for="observaciones">Observaciones:</label>
+                <textarea id="observaciones" name="info" placeholder="Describe las observaciones"></textarea>
+
+                <div class="botonesFormu">
+                    <button type="submit" onclick="validarFecha(event)">Guardar cita</button>
+                    <button type="button" onclick="location.href='../Index.html'">Volver al inicio</button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>Clínica dental</p>
+        <p>Teléfono 999 555 666</p>
+        <p>Calle Sin Parada S/N</p>
+    </footer>
+
+</div>
+
+<script src="../js/Listado.js"></script>
+<script src="../js/validacion.js"></script>
+
+</body>
+</html>
